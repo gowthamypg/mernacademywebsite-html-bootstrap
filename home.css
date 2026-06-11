@@ -1,0 +1,58 @@
+#parent{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    align-items: center;
+}
+.containerdiv{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#parent{
+    background-color: rgb(0, 0, 34);
+    color: white;
+}
+#learncontainer{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 220px;
+      background-color: rgb(180, 218, 238);
+}
+button{
+    background-color: rgb(38, 38, 224);
+    color: white;
+    padding: 5px;
+}
+#foot{
+    color: rgb(3, 3, 35);
+    text-decoration: underline;
+    text-align: center;
+   
+}
+#image{
+    display: flex;
+    justify-content: space-evenly;
+}
+#parent2{
+    display: flex;
+    justify-content: space-evenly;
+}
+#parent3{
+background-color: rgb(0, 0, 34);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#main{
+    background-color: white;
+    margin-bottom: 55px;
+}
